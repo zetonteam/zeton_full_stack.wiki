@@ -6,5 +6,5 @@ Pierwotnie, nazwa "Żeton" pochodziła od systemu żetonowego, jednej z metod w 
 
 ## Do zrobienia
 
-- [] zdecydowanie o chwytliwej nazwie aplikacji po angielsku
-- [] przygotowanie nowego logo i identyfikacji graficznej dla aplikacji
+- zdecydowanie o chwytliwej nazwie aplikacji po angielsku
+- przygotowanie nowego logo i identyfikacji graficznej dla aplikacji
